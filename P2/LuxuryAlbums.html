@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Stories – The Photo Mistri</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<!-- HEADER -->
+    <header class="fixed top-0 w-full z-50 bg-black/60 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <img src="logo.png" alt="The Photo Mistri" class="h-12">
+            <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+                <a href="home.html" class="hover:text-red-500">Home</a>
+                <a href="about.html" class="hover:text-red-500">About</a>
+                <a href="stories.html" class="hover:text-red-500">Stories</a>
+                <a href="films.html" class="hover:text-red-500">Films</a>
+                <a href="contact.html" class="hover:text-red-500">Contact</a>
+            </nav>
+            <a href="#" class="border border-red-500 px-4 py-2 text-sm hover:bg-red-500 transition">
+                Book Now
+            </a>
+        </div>
+    </header>
+
+<body class="bg-black">
+    <section class="relative w-[90vw] max-w-6xl h-[500px]  overflow-hidden shadow-xl rounded-xl">
+
+  <!-- LEFT HALF CIRCLE IMAGE -->
+  <div class="absolute left-0 top-1/2 -translate-y-1/2 w-[320px] h-[320px] overflow-hidden rounded-r-full ml-20">
+    <img src="weddingshoot7.JPG"
+         class="w-full h-full object-cover" />
+  </div>
+
+  <!-- CENTER OVERLAPPING IMAGE -->
+  <div class="absolute left-[260px] top-1/2 -translate-y-1/2 z-20 bg-white p-3 shadow-lg">
+    <img src="weddingshoot16.JPG"
+         class="w-[220px] h-[220px] object-cover" />
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div class="absolute right-0 top-0 w-[60%] h-full px-12 py-10 flex flex-col justify-between">
+
+    <!-- RIGHT TOP TEXT -->
+    <div class="text-right">
+      <h2 class="text-3xl font-serif text-gray-800">Soulmate</h2>
+      <p class="italic text-5xl text-red-500 mt-1">Sweet Moment</p>
+      <p class="text-gray-600 text-sm mt-4 leading-relaxed max-w-md ml-auto">
+        Some people walk into your life and make you feel
+        like you've known them forever.
+      </p>
+    </div>
+
+    <!-- BOTTOM LEFT TEXT -->
+    <div class="text-left">
+      <h3 class="text-xl font-semibold text-gray-800">Sweet</h3>
+      <p class="italic text-4xl text-red-500">Moment</p>
+    </div>
+
+  </div>
+
+</section>
+<footer class="bg-black text-gray-400 pt-20 pb-10 px-6 lg:px-20">
+    
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+        <!-- Brand / About -->
+        <div>
+            <h2 class="text-white text-2xl font-semibold tracking-wide mb-4">
+                The Photo Mistri
+            </h2>
+            <p class="text-sm leading-relaxed">
+                Turning fleeting moments into timeless stories.  
+                Luxury wedding & lifestyle photography crafted with emotion, detail, and cinematic elegance.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Quick Links</h3>
+            <ul class="space-y-3 text-sm">
+                <li><a href="#" class="hover:text-white transition">Home</a></li>
+                <li><a href="#" class="hover:text-white transition">About</a></li>
+                <li><a href="#" class="hover:text-white transition">Services</a></li>
+                <li><a href="#" class="hover:text-white transition">Portfolio</a></li>
+                <li><a href="#" class="hover:text-white transition">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Photography</h3>
+            <ul class="space-y-3 text-sm">
+                <li>Wedding Photography</li>
+                <li>Pre-Wedding Shoots</li>
+                <li>Cinematic Films</li>
+                <li>Portrait Sessions</li>
+                <li>Luxury Albums</li>
+            </ul>
+        </div>
+
+        <!-- Social / Contact -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Connect</h3>
+            <p class="text-sm mb-4">
+                Let’s create something beautiful together.
+            </p>
+
+            <div class="flex space-x-5 text-xl">
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-800 mt-16 pt-6 text-center text-sm">
+        <p>
+            © 2026 <span class="text-white">The Photo Mistri</span>.  
+            Crafted with passion & precision.
+        </p>
+    </div>
+
+</footer>
+</body>
+</html>

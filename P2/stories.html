@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Stories – The Photo Mistri</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Playfair Display', serif;
+            background: #0b0b0b;
+            color: white;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Scroll reveal animations */
+        .fade-slide {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s ease;
+        }
+
+        .fade-slide.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .fade-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 1s ease;
+        }
+
+        .fade-left.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 1s ease;
+        }
+
+        .fade-right.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+</head>
+
+<body class="bg-black">
+
+    <!-- HEADER -->
+    <header class="fixed top-0 w-full z-50 bg-black/70 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <img src="logo.png" class="h-12">
+            <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+                <a href="home.html" class="hover:text-red-500">Home</a>
+                <a href="about.html" class="hover:text-red-500">About</a>
+                <a href="stories.html" class="text-red-500">Stories</a>
+                <a href="films.html" class="hover:text-red-500">Films</a>
+                <a href="contact.html" class="hover:text-red-500">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="h-[70vh] relative flex items-center justify-center bg-center bg-cover"
+        style="background-image: url('weddingshoot12.JPG');">
+        <div class="absolute inset-0 bg-black/60"></div>
+        <div class="relative text-center px-6 fade-slide">
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6 text-red-500">Our Stories</h1>
+            <p class="text-gray-300 text-lg max-w-2xl mx-auto">
+                Capturing Moments That Last Forever. Every love story is unique, and every wedding tells a tale of joy,
+                laughter, and unforgettable moments.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 1: The Beginning of Every Love Story -->
+    <section class="py-32 bg-neutral-950">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="fade-left">
+                <h2 class="text-4xl font-bold mb-6 text-red-500">The Beginning of Every Love Story</h2>
+                <p class="text-gray-400 leading-relaxed text-lg">
+                    From the first engagement shoot to the final send-off, we believe that every couple’s journey
+                    deserves to be celebrated in its own light.
+                    <br><br>
+                    Our lens follows the path of your love, documenting candid moments, subtle gestures, and heartfelt
+                    laughter that define your connection.
+                    <br><br>
+                    <em>“Photography is more than just an image; it is the memory of how it felt in that moment.”</em>
+                    <br><br>
+                    We work closely with you to understand your vision, style, and personality, ensuring every image
+                    reflects your authentic story.
+                </p>
+            </div>
+            <!-- SCROLLING IMAGE STRIP -->
+            <!-- SCROLLING IMAGE STRIP -->
+            <!-- SCROLLING IMAGE STRIP -->
+            <div class="overflow-hidden w-full">
+
+                <div class="scroll-ltr flex gap-8">
+
+                    <!-- ORIGINAL 7 IMAGES -->
+                    <div class="slide"><img src="photo1.JPG"></div>
+                    <div class="slide"><img src="photo4.JPG"></div>
+                    <div class="slide"><img src="photo5.JPG"></div>
+                    <div class="slide"><img src="photo6.JPG"></div>
+                    <div class="slide"><img src="photo7.JPG"></div>
+                    <div class="slide"><img src="photo8.JPG"></div>
+                    <div class="slide"><img src="photo2.JPG"></div>
+
+                    <!-- DUPLICATED 7 IMAGES -->
+                    <div class="slide"><img src="photo1.JPG"></div>
+                    <div class="slide"><img src="photo4.JPG"></div>
+                    <div class="slide"><img src="photo5.JPG"></div>
+                    <div class="slide"><img src="photo6.JPG"></div>
+                    <div class="slide"><img src="photo7.JPG"></div>
+                    <div class="slide"><img src="photo8.JPG"></div>
+                    <div class="slide"><img src="photo2.JPG"></div>
+
+                </div>
+            </div>
+
+            <style>
+                @keyframes marqueeLTR {
+                    from {
+                        transform: translateX(0);
+                    }
+
+                    to {
+                        transform: translateX(-50%);
+                    }
+                }
+
+                .scroll-ltr {
+                    animation: marqueeLTR 5s linear infinite;
+                }
+
+                .slide {
+                    width: 320px;
+                    flex-shrink: 0;
+                }
+
+                .slide img {
+                    width: 100%;
+                    border-radius: 16px;
+                    filter: grayscale(100%);
+                    transition: filter 0.7s ease;
+                }
+
+                .slide img:hover {
+                    filter: grayscale(0%);
+                }
+
+                /* Hover pause */
+                .scroll-ltr:hover {
+                    animation-play-state: paused;
+                }
+            </style>
+
+
+
+
+            <!--<div class="fade-right">
+                <img src="weddingshoot10.JPG" class="rounded-xl grayscale hover:grayscale-0 transition duration-700">
+            </div>-->
+        </div>
+    </section>
+
+    <!-- SECTION 2: Weddings – A Day Full of Emotions -->
+    <section class="py-32">
+        <div class="max-w-5xl mx-auto px-6 fade-slide">
+            <h2 class="text-4xl font-bold mb-6 text-red-500">Weddings – A Day Full of Emotions</h2>
+            <p class="text-gray-400 leading-relaxed text-lg">
+                Weddings are a whirlwind of emotions, and our goal is to freeze these fleeting moments for eternity.
+                From the nervous excitement of morning preparations to joyful celebration on the dance floor, we
+                document every glance, tear, and burst of laughter.
+                <br><br>
+                Our approach blends candid storytelling with artistic portraiture, capturing not just the event but the
+                emotions that make it extraordinary. Every wedding is different, and we tailor our photography to suit
+                the mood, style, and personality of each couple.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- HORIZONTAL CIRCLES SECTION -->
+    
+    <!-- END HORIZONTAL CIRCLES SECTION -->
+
+
+    <!-- SECTION 3: Moments That Speak Without Words -->
+   <section class="py-32 bg-neutral-950">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+        <!-- LEFT IMAGE -->
+        <div class="fade-left">
+            <img src="weddingshoot4.JPG"
+                 class="rounded-xl grayscale hover:grayscale-0 transition duration-700">
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="fade-right">
+            <h2 class="text-4xl font-bold mb-6 text-red-500">
+                Moments That Speak Without Words
+            </h2>
+
+            <p class="text-gray-400 leading-relaxed text-lg mb-8">
+                Some of the most magical moments pass by unnoticed—the gentle squeeze of a hand, the shy glance
+                between a couple, or laughter shared with family and friends.
+                Our photography celebrates these unspoken stories, preserving memories that words cannot describe.
+                <br><br>
+                Each frame is carefully composed yet spontaneous, reflecting the beauty of life as it unfolds
+                naturally.
+            </p>
+
+            <!-- BUTTON -->
+            <a href="Pre-Wedding Shoots.html"
+               class="inline-block px-8 py-3 border border-red-500 text-red-500 
+                      uppercase tracking-widest text-sm font-medium
+                      hover:bg-red-500 hover:text-black transition duration-300">
+                View More
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- SECTION 4: Capturing Details That Matter -->
+    <section class="py-32">
+        <div class="max-w-5xl mx-auto px-6 fade-slide">
+            <h2 class="text-4xl font-bold mb-6 text-red-500">Capturing Details That Matter</h2>
+            <p class="text-gray-400 leading-relaxed text-lg">
+                The beauty of a wedding lies not just in big moments, but in small, intricate details—the floral
+                arrangements, lace on a gown, candlelight flicker, and tiny expressions.
+                Our team pays meticulous attention to these, ensuring every texture, color, and nuance is perfectly
+                captured.
+                These details transform a wedding album from a collection of images into a timeless storybook.
+                <br />
+                Our approach is rooted in mindfulness and observation. We don’t just photograph what’s happening; we
+                capture the essence of the details that tell your story. Every fold of fabric, every shimmer of jewelry,
+                every intricate floral design is framed with precision and care. These details are not mere
+                decorations—they are the threads that weave together the tapestry of your wedding day.
+
+                We also focus on expressions that might otherwise go unnoticed—the tender glance of a parent seeing
+                their child in wedding attire for the first time, the joyful sparkle in the eyes of friends and family,
+                or the soft, nervous smile before the ceremony begins. These micro-moments, paired with meticulous
+                attention to objects and styling, create a narrative that feels alive and personal.
+
+                When you look back at your wedding album years from now, it’s these details that will transport you
+                instantly to that moment: the feel of the dress brushing against your hand, the scent of fresh flowers,
+                the warmth of candlelight flickering across a joyful room. By capturing these elements thoughtfully, we
+                transform a series of photographs into a timeless storybook, one that allows you to relive the emotions,
+                the beauty, and the intimacy of your wedding day, again and again.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 5: Your Story Through Our Lens -->
+    <section class="py-32 bg-neutral-950">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="fade-left">
+                <h2 class="text-4xl font-bold mb-6 text-red-500">Your Story Through Our Lens</h2>
+                <p class="text-gray-400 leading-relaxed text-lg">
+                    Every couple has a story, and it is our privilege to capture it.
+                    Whether a grand celebration or an intimate gathering, our passion is creating imagery that reflects
+                    your love, journey, and wedding day joy.
+                    <br><br>
+                    Our photographs are more than pictures—they are memories frozen in time, ready to be revisited for
+                    years to come.
+                </p>
+            </div>
+            <div class="fade-right">
+                <img src="weddingshoot6.JPG" class="rounded-xl grayscale hover:grayscale-0 transition duration-700">
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <section class="py-20 bg-neutral-950 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row gap-12">
+
+        <!-- LEFT IMAGE -->
+        <div class="w-full md:w-1/2 h-[520px] overflow-hidden rounded-t-4xl">
+            <img src="couple19.JPG"
+                 class="w-full h-full object-cover rounded-t-4xl"
+                 alt="Cinematic Wedding">
+        </div>
+
+        <!-- RIGHT TEXT CONTAINER -->
+        <div class="w-full md:w-1/2 h-[520px] flex flex-col justify-between">
+
+            <!-- 1️⃣ Horizontal heading -->
+            <h2 class="text-3xl md:text-4xl font-extrabold bg-clip-text text-transparent
+                       bg-gradient-to-r from-red-500 to-pink-500">
+                Cinematic Love Stories
+            </h2>
+
+            <!-- 2️⃣ Vertical left + 3 horizontal -->
+            <div class="flex items-start gap-6">
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-purple-400 to-indigo-600">
+                    Emotion
+                </div>
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-cyan-400 to-indigo-600">
+                    Together
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h3 class="text-xl font-semibold bg-clip-text text-transparent
+                               bg-gradient-to-r from-yellow-400 to-orange-500">
+                        Unscripted
+                    </h3>
+                    <h3 class="text-xl font-semibold bg-clip-text text-transparent
+                               bg-gradient-to-r from-pink-400 to-red-500">
+                        Raw Moments
+                    </h3>
+                    <h3 class="text-xl font-semibold bg-clip-text text-transparent
+                               bg-gradient-to-r from-blue-400 to-cyan-400">
+                        Pure Love
+                    </h3>
+                    
+                </div>
+            </div>
+
+            <!-- 3️⃣ Right aligned vertical (2 headings) -->
+            <div class="flex justify-end gap-6">
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-teal-400 to-blue-500">
+                    Soul
+                </div>
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-pink-400 to-red-500">
+                    Heart
+                </div>
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-teal-400 to-blue-500">
+                    Honest Love
+
+
+
+
+
+
+                </div>
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-pink-400 to-red-500">
+                    Deep Connection
+                </div>
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-pink-400 to-red-500">
+                    Silent Emotions
+                </div>
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-teal-400 to-blue-500">
+                    True Feelings
+                </div>
+                <div class="writing-vertical text-2xl font-bold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-pink-400 to-red-500">
+                    Soulful Frames
+                </div>
+            </div>
+
+            <!-- 4️⃣ Two horizontal headings -->
+            <div class="flex gap-6">
+                <h3 class="text-2xl font-bold bg-clip-text text-transparent
+                           bg-gradient-to-r from-indigo-400 to-purple-500">
+                    Timeless Frames
+                </h3>
+                <h3 class="text-2xl font-bold bg-clip-text text-transparent
+                           bg-gradient-to-r from-orange-400 to-yellow-400">
+                    Eternal Bonds
+                </h3>
+            </div>
+
+            <!-- 5️⃣ Vertical left + horizontal beside -->
+            <div class="flex items-center gap-6">
+                <div class="writing-vertical text-xl font-semibold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-green-400 to-teal-500">
+                    Rituals
+                </div>
+                  <div class="writing-vertical text-xl font-semibold
+                            bg-clip-text text-transparent
+                            bg-gradient-to-b from-green-400 to-teal-500">
+                   Endless Together
+                </div>
+                <h3 class="text-2xl font-semibold bg-clip-text text-transparent
+                           bg-gradient-to-r from-red-400 to-pink-500">
+                    Sacred Vows
+                </h3>
+                <h3 class="text-2xl font-semibold bg-clip-text text-transparent
+                           bg-gradient-to-r from-red-400 to-pink-500">
+                    Divine Union
+                </h3>
+            </div>
+
+            <!-- 6️⃣ Vertical single -->
+            <!--<div class="writing-vertical text-xl font-semibold
+                        bg-clip-text text-transparent
+                        bg-gradient-to-b from-yellow-400 to-orange-500">
+                Forever
+            </div>-->
+
+            <!-- 7️⃣ Three horizontal headings -->
+            <!--<div class="flex flex-wrap gap-6">
+                <h3 class="text-xl font-bold bg-clip-text text-transparent
+                           bg-gradient-to-r from-pink-400 to-red-500">
+                    Memories
+                </h3>
+                <h3 class="text-xl font-bold bg-clip-text text-transparent
+                           bg-gradient-to-r from-blue-400 to-indigo-500">
+                    Emotions
+                </h3>
+                <h3 class="text-xl font-bold bg-clip-text text-transparent
+                           bg-gradient-to-r from-purple-400 to-pink-500">
+                    Visual Poetry
+                </h3>
+            </div>-->
+
+        </div>
+    </div>
+
+    <!-- Vertical text utility -->
+    <style>
+        .writing-vertical {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+    </style>
+</section>
+
+
+<style>
+/* ================= ANIMATION SAFETY WRAPPERS ================= */
+.anim-wrap {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.anim-inner {
+  width: 100%;
+  height: 100%;
+  animation-duration: 8s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* ================= ANIMATION DIRECTIONS ================= */
+.lr { animation-name: slideLR; }
+.td { animation-name: slideTD; animation-delay: 1s; }
+.rl { animation-name: slideRL; animation-delay: 2s; }
+.bu { animation-name: slideBU; animation-delay: 3s; }
+
+/* ================= KEYFRAMES (NO OVERLAP) ================= */
+@keyframes slideLR {
+  0% { transform: translateX(-30px); }
+  15% { transform: translateX(0); }
+  50% { transform: translateX(0); }
+  100% { transform: translateX(-30px); }
+}
+
+@keyframes slideTD {
+  0% { transform: translateY(-30px); }
+  15% { transform: translateY(0); }
+  50% { transform: translateY(0); }
+  100% { transform: translateY(-30px); }
+}
+
+@keyframes slideRL {
+  0% { transform: translateX(30px); }
+  15% { transform: translateX(0); }
+  50% { transform: translateX(0); }
+  100% { transform: translateX(30px); }
+}
+
+@keyframes slideBU {
+  0% { transform: translateY(30px); }
+  15% { transform: translateY(0); }
+  50% { transform: translateY(0); }
+  100% { transform: translateY(30px); }
+}
+</style>
+
+
+
+
+<section style="
+    width:100%;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:black;
+    overflow:hidden;
+">
+
+  <!-- MAIN CONTAINER -->
+  <div style="
+      width:85vw;
+      height:90vh;
+      max-height:90vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+  ">
+
+    <!-- HEADING -->
+    <div style="text-align:center;">
+        <h2 class="text-5xl font-semibold text-red-500">
+                Crafted Moments. Cinematic Frames.
+            </h2>
+      
+      <p style="color:#9ca3af; margin-top:6px; font-size:12px;">
+        A glimpse into timeless wedding stories
+      </p>
+    </div>
+
+    <!-- IMAGE GRID (AUTO FIT INSIDE 90vh) -->
+    <div style="
+        flex:1;
+        max-height:65%;
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        grid-template-rows:repeat(2,1fr);
+        gap:12px;
+        overflow:hidden;
+    ">
+
+      <!-- DIV 1 -->
+      <div class="anim-wrap">
+        <div class="anim-inner lr">
+          <img src="weddingshoot12.JPG"
+               style="width:100%; height:100%; object-fit:cover;">
+        </div>
+      </div>
+
+      <!-- DIV 2 -->
+      <div class="anim-wrap">
+        <div class="anim-inner td"
+             style="display:flex; gap:10px; height:100%;">
+
+          <div style="width:40%; height:100%; overflow:hidden;">
+            <img src="weddingshoot15.JPG"
+                 style="width:100%; height:100%; object-fit:cover;">
+          </div>
+
+          <div style="width:60%; height:100%; display:flex; flex-direction:column; gap:10px;">
+            <div style="flex:1; overflow:hidden;">
+              <img src="photo9.JPG"
+                   style="width:100%; height:100%; object-fit:cover;">
+            </div>
+            <div style="flex:1; overflow:hidden;">
+              <img src="photo4.JPG"
+                   style="width:100%; height:100%; object-fit:cover;">
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- DIV 3 -->
+      <div class="anim-wrap">
+        <div class="anim-inner rl"
+             style="display:flex; gap:10px; height:100%;">
+          <div style="flex:1; overflow:hidden;">
+            <img src="couple17.JPG"
+                 style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div style="flex:1; overflow:hidden;">
+            <img src="couples4.JPG"
+                 style="width:100%; height:100%; object-fit:cover;">
+          </div>
+        </div>
+      </div>
+
+      <!-- DIV 4 -->
+      <div class="anim-wrap">
+        <div class="anim-inner bu">
+          <img src="weddingshoot13.JPG"
+               style="width:100%; height:100%; object-fit:cover;">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BUTTON -->
+    <div style="text-align:center;">
+      <a href="LuxuryAlbums.html"
+         style="
+           display:inline-block;
+           padding:10px 28px;
+           border:1px solid #ff4d4d;
+           color:white;
+           text-decoration:none;
+           letter-spacing:2px;
+           font-size:11px;
+           text-transform:uppercase;
+           transition:all 0.3s ease;
+         "
+         onmouseover="this.style.background='#ff4d4d'"
+         onmouseout="this.style.background='transparent'">
+        View Pics
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+    <!-- CTA / Inspirational Ending -->
+    <section class="py-32 text-center">
+        <div class="max-w-4xl mx-auto px-6 fade-slide">
+            <h2 class="text-4xl font-bold mb-6 text-red-500">Because Every Love Story Deserves To Be Remembered</h2>
+            <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                Let us help you tell yours with authenticity, emotion, and cinematic elegance.
+            </p>
+            <a href="contact.html"
+                class="bg-red-500 px-8 py-4 uppercase text-sm tracking-widest hover:bg-red-600 transition">
+                Connect With Us
+            </a>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <script>
+        const elements = document.querySelectorAll('.fade-slide, .fade-left, .fade-right');
+        window.addEventListener('scroll', () => {
+            elements.forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight - 120) {
+                    el.classList.add('active');
+                }
+            });
+        });
+    </script>
+    <footer class="bg-black text-gray-400 pt-20 pb-10 px-6 lg:px-20">
+    
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+        <!-- Brand / About -->
+        <div>
+            <h2 class="text-white text-2xl font-semibold tracking-wide mb-4">
+                The Photo Mistri
+            </h2>
+            <p class="text-sm leading-relaxed">
+                Turning fleeting moments into timeless stories.  
+                Luxury wedding & lifestyle photography crafted with emotion, detail, and cinematic elegance.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Quick Links</h3>
+            <ul class="space-y-3 text-sm">
+                <li><a href="#" class="hover:text-white transition">Home</a></li>
+                <li><a href="#" class="hover:text-white transition">About</a></li>
+                <li><a href="#" class="hover:text-white transition">Services</a></li>
+                <li><a href="#" class="hover:text-white transition">Portfolio</a></li>
+                <li><a href="#" class="hover:text-white transition">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Photography</h3>
+            <ul class="space-y-3 text-sm">
+                <li>Wedding Photography</li>
+                <li>Pre-Wedding Shoots</li>
+                <li>Cinematic Films</li>
+                <li>Portrait Sessions</li>
+                <li>Luxury Albums</li>
+            </ul>
+        </div>
+
+        <!-- Social / Contact -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Connect</h3>
+            <p class="text-sm mb-4">
+                Let’s create something beautiful together.
+            </p>
+
+            <div class="flex space-x-5 text-xl">
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-800 mt-16 pt-6 text-center text-sm">
+        <p>
+            © 2026 <span class="text-white">The Photo Mistri</span>.  
+            Crafted with passion & precision.
+        </p>
+    </div>
+
+</footer>
+
+
+    <!-- FOOTER 
+    <footer class="bg-black border-t border-neutral-800 py-16">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <img src="logo.png" class="h-16 mx-auto mb-6">
+            <p class="text-gray-500 text-sm">© 2026 The Photo Mistri. Luxury Wedding Storytellers.</p>
+            <div class="flex justify-center gap-8 mt-8 uppercase tracking-widest text-sm">
+                <a href="#" class="hover:text-red-500">Instagram</a>
+                <a href="#" class="hover:text-red-500">YouTube</a>
+                <a href="#" class="hover:text-red-500">Contact</a>
+            </div>
+        </div>
+    </footer>-->
+
+    <!-- SCROLL REVEAL SCRIPT -->
+    
+
+</body>
+
+</html>

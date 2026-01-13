@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About – The Photo Mistri</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Playfair Display', serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(70px);
+            transition: all 1.2s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white">
+
+    <!-- HEADER -->
+    <header class="fixed top-0 w-full z-50 bg-black/70 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <img src="logo.png" class="h-12">
+            <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+                <a href="home.html" class="hover:text-red-500">Home</a>
+                <a href="about.html" class="text-red-500">About</a>
+                <a href="stories.html" class="hover:text-red-500">Stories</a>
+                <a href="films.html" class="hover:text-red-500">Films</a>
+                <a href="contact.html" class="hover:text-red-500">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- INTRO -->
+    <section class="pt-44 pb-32">
+        <div class="max-w-5xl mx-auto px-6 reveal">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-10 leading-tight">
+                We Don’t Just Capture Weddings.<br>
+                <span class="text-red-500">We Preserve Emotions.</span>
+            </h1>
+
+            <p class="text-gray-400 text-lg leading-relaxed">
+                The Photo Mistri is a luxury wedding photography & filmmaking studio
+                dedicated to telling honest, emotional and cinematic love stories.
+                <br><br>
+                For us, a wedding is not a single day event —
+                it is a collection of fleeting emotions, quiet moments,
+                loud celebrations and timeless bonds that deserve to be remembered beautifully.
+            </p>
+        </div>
+    </section>
+
+    <!-- BRAND STORY -->
+    <section class="py-32 bg-neutral-950">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+
+        <!-- Text Content -->
+        <div class="reveal">
+            <h2 class="text-5xl font-bold mb-6 text-red-500">Our Story</h2>
+
+            <p class="text-gray-400 leading-relaxed text-lg">
+                The journey of The Photo Mistri began with a simple idea —
+                to move away from artificial poses and create wedding visuals
+                that feel raw, emotional and cinematic.
+                <br><br>
+                Over the years, we have documented weddings across cultures,
+                traditions and landscapes, each one teaching us that
+                real beauty lies in authenticity.
+                <br><br>
+                Our work is inspired by cinema, music and real human connections,
+                allowing us to craft stories that feel personal and timeless.
+            </p>
+
+            <!-- Buttons -->
+            <div class="mt-10 flex gap-6 flex-wrap">
+                <button onclick="openPopup()"
+                    class="border border-red-500 text-red-500 px-8 py-3
+                           uppercase tracking-widest text-sm
+                           hover:bg-red-500 hover:text-black
+                           transition duration-300">
+                    Know More
+                </button>
+
+                <a href="#"
+                   class="bg-red-500 text-black px-8 py-3
+                          uppercase tracking-widest text-sm
+                          hover:bg-red-600
+                          transition duration-300">
+                    View Story
+                </a>
+            </div>
+        </div>
+
+        <!-- Image -->
+        <div class="reveal">
+            <img src="couples3.JPG"
+                 class="rounded-xl grayscale hover:grayscale-0 transition duration-700">
+        </div>
+
+    </div>
+
+    <!-- Popup Overlay -->
+    <div id="storyPopup"
+         class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50 px-6">
+
+        <!-- Popup Box -->
+        <div class="bg-neutral-900 max-w-2xl w-full rounded-xl p-10 relative">
+            
+            <!-- Close Button -->
+            <button onclick="closePopup()"
+                class="absolute top-4 right-4 text-gray-400 hover:text-white text-2xl">
+                &times;
+            </button>
+
+            <h3 class="text-3xl font-bold mb-4 text-red-500">
+                Our Journey
+            </h3>
+
+            <p class="text-gray-400 leading-relaxed">
+                At The Photo Mistri, storytelling goes beyond photography.
+                We believe weddings are a blend of emotions, traditions, and
+                unscripted moments that deserve to be preserved honestly.
+                <br><br>
+                Every frame we capture is guided by light, emotion, and
+                connection — creating cinematic narratives that stand the
+                test of time.
+                <br><br>
+                Our approach is subtle, immersive, and deeply personal,
+                allowing couples to relive their story again and again.
+            </p>
+        </div>
+    </div>
+
+    <!-- Popup Script -->
+    <script>
+        function openPopup() {
+            document.getElementById("storyPopup").classList.remove("hidden");
+            document.getElementById("storyPopup").classList.add("flex");
+        }
+
+        function closePopup() {
+            document.getElementById("storyPopup").classList.add("hidden");
+            document.getElementById("storyPopup").classList.remove("flex");
+        }
+    </script>
+</section>
+
+
+
+
+<section class="py-24 bg-neutral-950">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Main Heading -->
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-bold text-red-500">Featured Wedding Moments</h2>
+        </div>
+
+        <!-- 3 Columns -->
+        <div class="grid md:grid-cols-3 gap-8 items-start">
+
+            <!-- LEFT DIV -->
+            <div class="flex flex-col items-center text-center">
+                <img src="wedding1.JPG" alt="Wedding Photo" class="w-64 h-64 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-semibold text-red-500 mb-2">Romantic Memories</h3>
+                <p class="text-gray-400 italic">
+                    "Capturing love, laughter, and timeless moments that last forever."
+                </p>
+            </div>
+
+            <!-- MIDDLE DIV -->
+            <div class="relative">
+                <img src="wedding2.JPG" alt="Wedding Scene"
+                     class="w-full h-96 object-cover rounded-t-lg border-t-4 border-red-500 border-b border-gray-700">
+            </div>
+
+            <!-- RIGHT DIV -->
+            <div class="flex items-center">
+                <!-- Vertical Text -->
+                <div class="writing-vertical text-red-500 font-bold text-3xl mr-4">
+                    Wedding Styles
+                </div>
+
+                <!-- Side Image -->
+                <img src="photo7.JPG" alt="Wedding Side" class="h-full w-1/3 object-cover rounded-lg">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Vertical Text Utility -->
+<style>
+    .writing-vertical {
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+    }
+</style>
+
+
+    <!-- VISUAL SCROLL -->
+    <section class="w-[90vw] h-[86vh] mx-auto overflow-hidden flex flex-col items-center justify-start pt-8">
+
+    <!-- Heading -->
+    <h2 class="text-5xl font-bold text-red-500 mb-10 text-center">
+        Frozen Emotions, Timeless Visuals
+    </h2>
+
+    <!-- SCROLLING IMAGE TRACK -->
+    <div class="flex gap-10 animate-[scroll_45s_linear_infinite] items-center">
+
+        <img src="couples4.JPG" class="h-[70vh] w-auto rounded-xl object-cover flex-shrink-0">
+        <img src="couples20.JPG" class="h-[70vh] w-auto rounded-xl object-cover flex-shrink-0">
+        <img src="couples2.JPG" class="h-[70vh] w-auto rounded-xl object-cover flex-shrink-0">
+        <img src="photo10.JPG" class="h-[70vh] w-auto rounded-xl object-cover flex-shrink-0">
+        <img src="weddingshoot12.JPG" class="h-[70vh] w-auto rounded-xl object-cover flex-shrink-0">
+        <img src="weddingshoots18.JPG" class="h-[70vh] w-auto rounded-xl object-cover flex-shrink-0">
+
+    </div>
+
+</section>
+
+
+    <style>
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+
+
+    <!-- OUR PROCESS -->
+    <section class="py-32">
+        <div class="max-w-5xl mx-auto px-6 reveal">
+            <h2 class="text-4xl font-bold mb-10 text-center">How We Work</h2>
+
+            <p class="text-gray-400 text-lg leading-relaxed">
+                Every wedding we document follows a thoughtful and personalized process.
+                <br><br>
+                <strong>Understanding:</strong>
+                We begin by understanding your story, your personalities and
+                what truly matters to you.
+                <br><br>
+                <strong>Observing:</strong>
+                On the wedding day, we blend into the background,
+                observing moments as they unfold naturally.
+                <br><br>
+                <strong>Storytelling:</strong>
+                During post-production, we carefully curate visuals,
+                music and emotions to create a cinematic narrative
+                that reflects your journey.
+            </p>
+        </div>
+    </section>
+
+
+    <section class="w-full min-h-screen bg-neutral-950 flex items-center justify-center text-white">
+
+        <!-- MAIN CONTAINER -->
+        <div class="w-[85vw] h-[80vh] flex justify-between items-center">
+
+            <!-- DIV 1 : HEADINGS -->
+            <div class="w-[30%] h-[80%] flex flex-col justify-center gap-4">
+                <h2 class="text-4xl font-semibold">
+                    Wedding Stories
+                </h2>
+                <h3 class="text-2xl text-red-500">
+                    Crafted With Emotions
+                </h3>
+                <h4 class="text-lg text-gray-400">
+                    Memories That Last Forever
+                </h4>
+            </div>
+
+            <!-- DIV 2 : IMAGE -->
+            <div class="w-[30%] h-[90%] overflow-hidden">
+                <img src="weddingshoots18.JPG" alt="Wedding Photography" class="w-full h-full object-cover" />
+            </div>
+
+            <!-- DIV 3 : PARAGRAPH TEXT -->
+            <div class="w-[30%] h-[80%] flex items-center">
+                <p class="text-gray-400 leading-relaxed">
+                    Every wedding story we capture is built on real emotions, timeless connections,
+                    and authentic moments. From quiet glances to grand celebrations, our photography
+                    transforms fleeting seconds into memories you’ll cherish forever.
+                    <br /><br />
+                    We believe true storytelling lies in simplicity, honesty, and the beauty of
+                    unscripted love.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PHILOSOPHY -->
+    <section class="py-32 bg-neutral-950">
+        <div class="max-w-4xl mx-auto px-6 reveal text-center">
+            <h2 class="text-4xl font-bold mb-8">Our Philosophy</h2>
+            <p class="text-gray-400 text-lg leading-relaxed">
+                We believe luxury is subtle.
+                It is not loud colors or heavy edits.
+                <br><br>
+                Luxury is patience.
+                Luxury is emotion.
+                Luxury is telling your story with honesty and depth.
+                <br><br>
+                Our goal is to create wedding photographs and films
+                that feel just as beautiful decades later
+                as they did on the day they were created.
+            </p>
+        </div>
+    </section>
+
+    <!-- SHORT FILMS -->
+    <section class="py-24 overflow-x-hidden">
+    <div class="max-w-6xl mx-auto px-6 overflow-x-hidden">
+
+        <!-- Heading -->
+        <div class="mb-10 reveal">
+            <h2 class="text-5xl font-bold text-red-500">Cinematic Wedding Shorts</h2>
+            <p class="text-gray-400 mt-4 max-w-2xl">
+                Short visual stories crafted for modern couples —
+                capturing emotions in their purest, vertical form.
+            </p>
+        </div>
+
+        <!-- Scrolling Shorts Section -->
+        <section class="h-[55vh] w-full overflow-hidden bg-neutral-950 flex items-center">
+
+            <div class="relative w-full h-full overflow-hidden">
+                <div class="flex gap-6 scroll-slider items-center h-full will-change-transform">
+
+                    <!-- Slide -->
+                    <div class="aspect-[9/16] w-[200px] shrink-0">
+                        <iframe class="w-full h-full rounded-lg"
+                            src="https://www.youtube.com/shorts/BS7fsLXWVCg"
+                            allowfullscreen></iframe>
+                    </div>
+
+                    <div class="aspect-[9/16] w-[200px] shrink-0">
+                        <iframe class="w-full h-full rounded-lg"
+                            src="https://www.youtube.com/shorts/LGgJTfN6nC8"
+                            allowfullscreen></iframe>
+                    </div>
+
+                    <div class="aspect-[9/16] w-[200px] shrink-0">
+                        <iframe class="w-full h-full rounded-lg"
+                            src="https://www.youtube.com/shorts/nCu8oGJEGpc"
+                            allowfullscreen></iframe>
+                    </div>
+
+                    <div class="aspect-[9/16] w-[200px] shrink-0">
+                        <iframe class="w-full h-full rounded-lg"
+                            src="https://www.youtube.com/shorts/FCoCCrZqIU8"
+                            allowfullscreen></iframe>
+                    </div>
+
+                    <div class="aspect-[9/16] w-[200px] shrink-0">
+                        <iframe class="w-full h-full rounded-lg"
+                            src="https://www.youtube.com/shorts/_9JDmUbI0sw"
+                            allowfullscreen></iframe>
+                    </div>
+
+                    <!-- duplicate -->
+                    <div class="aspect-[9/16] w-[200px] shrink-0">
+                        <iframe class="w-full h-full rounded-lg"
+                            src="https://www.youtube.com/shorts/BS7fsLXWVCg"
+                            allowfullscreen></iframe>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Button -->
+        <div class="text-center mt-12">
+            <a href="#"
+               class="inline-block border border-red-500 text-red-500 px-10 py-3
+                      uppercase tracking-widest text-sm
+                      hover:bg-red-500 hover:text-black
+                      transition duration-300">
+                More Video
+            </a>
+        </div>
+
+        <!-- Inline CSS -->
+        <style>
+            @keyframes scrollX {
+                0% {
+                    transform: translateX(0);
+                }
+                100% {
+                    transform: translateX(-50%);
+                }
+            }
+
+            .scroll-slider {
+                animation: scrollX 35s linear infinite;
+            }
+
+            .scroll-slider:hover {
+                animation-play-state: paused;
+            }
+        </style>
+
+    </div>
+</section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="py-32 bg-neutral-950">
+        <div class="max-w-5xl mx-auto px-6 reveal">
+            <h2 class="text-4xl font-bold mb-8 text-center">Why Couples Choose Us</h2>
+            <p class="text-gray-400 text-lg leading-relaxed text-center">
+                Couples who choose The Photo Mistri value emotion over trends,
+                storytelling over poses and authenticity over perfection.
+                <br><br>
+                If you are looking for wedding visuals that feel cinematic,
+                meaningful and deeply personal — you are in the right place.
+            </p>
+        </div>
+    </section>
+
+
+
+<footer class="bg-black text-gray-400 pt-20 pb-10 px-6 lg:px-20">
+    
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+        <!-- Brand / About -->
+        <div>
+            <h2 class="text-white text-2xl font-semibold tracking-wide mb-4">
+                The Photo Mistri
+            </h2>
+            <p class="text-sm leading-relaxed">
+                Turning fleeting moments into timeless stories.  
+                Luxury wedding & lifestyle photography crafted with emotion, detail, and cinematic elegance.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Quick Links</h3>
+            <ul class="space-y-3 text-sm">
+                <li><a href="#" class="hover:text-white transition">Home</a></li>
+                <li><a href="#" class="hover:text-white transition">About</a></li>
+                <li><a href="#" class="hover:text-white transition">Services</a></li>
+                <li><a href="#" class="hover:text-white transition">Portfolio</a></li>
+                <li><a href="#" class="hover:text-white transition">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Photography</h3>
+            <ul class="space-y-3 text-sm">
+                <li>Wedding Photography</li>
+                <li>Pre-Wedding Shoots</li>
+                <li>Cinematic Films</li>
+                <li>Portrait Sessions</li>
+                <li>Luxury Albums</li>
+            </ul>
+        </div>
+
+        <!-- Social / Contact -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Connect</h3>
+            <p class="text-sm mb-4">
+                Let’s create something beautiful together.
+            </p>
+
+            <div class="flex space-x-5 text-xl">
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-800 mt-16 pt-6 text-center text-sm">
+        <p>
+            © 2026 <span class="text-white">The Photo Mistri</span>.  
+            Crafted with passion & precision.
+        </p>
+    </div>
+
+</footer>
+
+
+    <!-- FOOTER 
+    <footer class="bg-black border-t border-neutral-800 py-16">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <img src="logo.png" class="h-16 mx-auto mb-6">
+            <p class="text-gray-500 text-sm">
+                © 2026 The Photo Mistri. Luxury Wedding Storytellers.
+            </p>
+
+            <div class="flex justify-center gap-8 mt-8 uppercase tracking-widest text-sm">
+                <a href="#" class="hover:text-red-500">Instagram</a>
+                <a href="#" class="hover:text-red-500">YouTube</a>
+                <a href="#" class="hover:text-red-500">Contact</a>
+            </div>
+        </div>
+    </footer>-->
+
+    <!-- SCROLL SCRIPT -->
+    <script>
+        const reveals = document.querySelectorAll('.reveal');
+        window.addEventListener('scroll', () => {
+            reveals.forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight - 120) {
+                    el.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>

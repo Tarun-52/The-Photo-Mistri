@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Contact – The Photo Mistri</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&display=swap" rel="stylesheet" />
+
+<style>
+body{
+  font-family: 'Playfair Display', serif;
+  background:#0b0b0b;
+  color:white;
+}
+input, textarea{
+  background:transparent;
+  border-bottom:1px solid #555;
+  outline:none;
+}
+input::placeholder, textarea::placeholder{
+  color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="fixed top-0 w-full z-50 bg-black/70 backdrop-blur-md">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <img src="logo.png" class="h-12">
+    <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+      <a href="home.html" class="hover:text-red-500">Home</a>
+      <a href="about.html" class="hover:text-red-500">About</a>
+      <a href="stories.html" class="hover:text-red-500">Stories</a>
+      <a href="films.html" class="hover:text-red-500">Films</a>
+      <a href="contact.html" class="text-red-500">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="pt-48 pb-32 text-center">
+  <p class="uppercase tracking-widest text-red-500 mb-6">Get In Touch</p>
+
+  <h1 class="text-5xl md:text-6xl font-semibold leading-tight mb-10">
+    Let’s Begin Your <br> Story Together
+  </h1>
+
+  <p class="text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
+    Every wedding begins with a conversation.
+    Tell us about your day, your vision, and your story —
+    we’d love to hear it.
+  </p>
+</section>
+
+<!-- ================= CONTACT FORM ================= -->
+<section class="py-32">
+  <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-24">
+
+    <!-- LEFT CONTENT -->
+    <div>
+      <h2 class="text-4xl font-semibold mb-10 text-red-500">
+        Share Your Vision
+      </h2>
+
+      <p class="text-lg text-gray-400 leading-relaxed mb-10">
+        We take on a limited number of weddings each year
+        to ensure every story receives our full attention.
+        If our work resonates with you, we’d love to connect.
+      </p>
+
+      <p class="text-lg text-gray-400 leading-relaxed">
+        Whether it’s a grand celebration or an intimate gathering,
+        your story matters to us.
+      </p>
+
+      <div class="mt-16 space-y-4 text-gray-300">
+        <p><span class="text-red-500">Email:</span> hello@thephotomistri.com</p>
+        <p><span class="text-red-500">Phone:</span> +91 98765 43210</p>
+        <p><span class="text-red-500">Location:</span> Available Worldwide</p>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <form class="space-y-10">
+
+      <div>
+        <input type="text" placeholder="Your Name" class="w-full py-3 text-lg">
+      </div>
+
+      <div>
+        <input type="email" placeholder="Email Address" class="w-full py-3 text-lg">
+      </div>
+
+      <div>
+        <input type="text" placeholder="Wedding Date & Location" class="w-full py-3 text-lg">
+      </div>
+
+      <div>
+        <textarea rows="4" placeholder="Tell us about your story..." class="w-full py-3 text-lg"></textarea>
+      </div>
+
+      <button
+        class="mt-10 border border-white px-12 py-4 uppercase tracking-widest text-sm hover:bg-white hover:text-black transition">
+        Send Inquiry
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- ================= QUOTE SECTION ================= -->
+<section class="py-40 bg-[#111] text-center">
+  <h2 class="text-4xl md:text-5xl font-semibold mb-10">
+    “Because every love story <br> deserves to be remembered.”
+  </h2>
+
+  <p class="text-gray-500 text-lg">
+    Let us help you tell yours.
+  </p>
+</section>
+
+
+
+<footer class="bg-black text-gray-400 pt-20 pb-10 px-6 lg:px-20">
+    
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+        <!-- Brand / About -->
+        <div>
+            <h2 class="text-white text-2xl font-semibold tracking-wide mb-4">
+                The Photo Mistri
+            </h2>
+            <p class="text-sm leading-relaxed">
+                Turning fleeting moments into timeless stories.  
+                Luxury wedding & lifestyle photography crafted with emotion, detail, and cinematic elegance.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Quick Links</h3>
+            <ul class="space-y-3 text-sm">
+                <li><a href="#" class="hover:text-white transition">Home</a></li>
+                <li><a href="#" class="hover:text-white transition">About</a></li>
+                <li><a href="#" class="hover:text-white transition">Services</a></li>
+                <li><a href="#" class="hover:text-white transition">Portfolio</a></li>
+                <li><a href="#" class="hover:text-white transition">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Photography</h3>
+            <ul class="space-y-3 text-sm">
+                <li>Wedding Photography</li>
+                <li>Pre-Wedding Shoots</li>
+                <li>Cinematic Films</li>
+                <li>Portrait Sessions</li>
+                <li>Luxury Albums</li>
+            </ul>
+        </div>
+
+        <!-- Social / Contact -->
+        <div>
+            <h3 class="text-white text-lg font-medium mb-5">Connect</h3>
+            <p class="text-sm mb-4">
+                Let’s create something beautiful together.
+            </p>
+
+            <div class="flex space-x-5 text-xl">
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-800 mt-16 pt-6 text-center text-sm">
+        <p>
+            © 2026 <span class="text-white">The Photo Mistri</span>.  
+            Crafted with passion & precision.
+        </p>
+    </div>
+
+</footer>
+
+
+<!-- ================= FOOTER ================= 
+<footer class="bg-black py-24 text-center text-sm text-gray-600">
+  <img src="Logo.PNG" class="h-12 mx-auto mb-6">
+  <p class="font-semibold text-red-500">The Photo Mistri</p>
+  <p>Luxury Wedding Photography & Films</p>
+
+  <div class="flex justify-center gap-10 mt-8 uppercase tracking-widest text-xs">
+    <a href="#" class="hover:opacity-60">Instagram</a>
+    <a href="#" class="hover:opacity-60">YouTube</a>
+    <a href="#" class="hover:opacity-60">Contact</a>
+  </div>
+
+  <p class="mt-10 text-xs">© 2026 The Photo Mistri</p>
+</footer>-->
+
+</body>
+</html>
